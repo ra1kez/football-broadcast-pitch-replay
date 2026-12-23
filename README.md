@@ -116,6 +116,12 @@ Goalkeepers and referees were filtered from some team-shape calculations to avoi
 4. Linearly interpolates missing ball coordinates and fills any remaining leading/trailing gaps.
 5. Writes the processed Parquet file and copies the metadata JSON.
 
+Install the utility dependencies first:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
 Example:
 
 ```bash
