@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Build artefacts
+build/
+dist/
+*.egg-info/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Raw match footage and large source media
+*.webm
+*.mov
+*.mkv
+*.avi
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.onnx
+*.engine
+*.ckpt
+
+# Generated datasets and exports
+exports/
+output/
+outputs/
+*.parquet
+*.csv
+
+# Keep explicitly selected demo MP4s trackable
+!demos/*.mp4
